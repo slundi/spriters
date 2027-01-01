@@ -38,7 +38,7 @@ stderrlog = "0.6"
 thiserror = "2"
 toml = "1.2"
 twox-hash = "2.1"
-walkdir = "2"
+walkdir = "3"
 
 [dev-dependencies]
 criterion = { version = "0.8", features = ["html_reports"] }
